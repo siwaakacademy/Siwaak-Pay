@@ -1,1 +1,6 @@
-assets
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#0866D9"/>
+<path d="M130 178c0-26 21-47 47-47h158c26 0 47 21 47 47v156c0 26-21 47-47 47H177c-26 0-47-21-47-47z" fill="#fff" opacity=".14"/>
+<path d="M326 189c-17-16-42-24-73-24-54 0-91 27-91 68 0 37 27 54 82 64 34 6 45 12 45 25 0 14-15 23-39 23-27 0-52-10-75-30l-30 37c26 24 62 37 103 37 57 0 96-27 96-71 0-37-25-54-80-65-36-7-48-12-48-25 0-12 13-20 34-20 22 0 43 8 62 23z" fill="#fff"/>
+<path d="M355 112l30 30-30 30" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
